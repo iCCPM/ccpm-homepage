@@ -1,0 +1,1 @@
+Source: world-atlas (TopoJSON from Natural Earth). Package license: ISC. Natural Earth data: public domain (naturalearthdata.com). Bundled locally for offline use; not fetched at runtime from CDN.
